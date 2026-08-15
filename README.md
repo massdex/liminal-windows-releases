@@ -7,4 +7,4 @@ This public repository is the binary-only update feed for Liminal Suite on Windo
 - Each release includes SHA-256 checksums and release notes.
 - Liminal never installs an update silently. The app opens this release page so the user remains in control of download and installation.
 
-Use the [Releases](https://github.com/yuval-mass/liminal-windows-releases/releases) page to download the latest Windows installer.
+Use the [Releases](https://github.com/massdex/liminal-windows-releases/releases) page to download the latest Windows installer.
