@@ -9,7 +9,7 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[2]
-GOVERNANCE = {"AGENTS.md", "CLAUDE.md", "README.md", "RELEASES.json",
+GOVERNANCE = {".gitattributes", "AGENTS.md", "CLAUDE.md", "README.md", "RELEASES.json",
               ".github/workflows/check.yml", ".github/checks/releases.py"}
 
 
@@ -53,7 +53,7 @@ def main(base):
             allowed.add(name)
             path = ROOT / name
             require(path.is_file() and not path.is_symlink(), "Missing or redirected asset")
-            require(isinstance(asset["size"], int) and asset["size"] == path.stat().st_size, "Asset size mismatch")
+            require(isinstance(asset["size"], int) and asset["size"] == path.stat().st_size, f"Asset size mismatch: {name}")
             with path.open("rb") as stream:
                 hashes[asset["name"]] = hashlib.file_digest(stream, "sha256").hexdigest()
             require(asset["sha256"] == hashes[asset["name"]], "Asset digest mismatch")
