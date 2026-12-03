@@ -1,0 +1,1 @@
+Bridge capsule: liminal-suite-windows. Before any work in this repository, load Bridge as your native pointer file says, then read this capsule's router, `${capsule:liminal-suite-windows}/AGENTS.md`, and follow it.

@@ -1,0 +1,56 @@
+{
+  "releases": [
+    {
+      "date": "2026-08-15",
+      "files": [
+        {
+          "name": "Liminal-Setup-v2.3.3.exe",
+          "sha256": "647f58d4aa62bc48eabe9d5e129a6a04c77bd8432c96a09764f86d8c56e22510",
+          "size": 492032
+        },
+        {
+          "name": "CHECKSUMS.sha256",
+          "sha256": "6542a2bd7c9500bdfa8a0569e5ebc15d91aa7db96829113f579d22857d8b2429",
+          "size": 92
+        }
+      ],
+      "review": {
+        "evidence_sha256": null,
+        "status": "historical"
+      },
+      "source_commit": "498bd528848c5016aa061c0b21e96e8731244fb9",
+      "source_tag": "v2.3.3",
+      "trial": {
+        "evidence_sha256": null,
+        "status": "historical"
+      },
+      "version": "2.3.3"
+    },
+    {
+      "date": "2026-12-03",
+      "files": [
+        {
+          "name": "Liminal-Setup-v2.3.4.exe",
+          "sha256": "14a68742e0ff6655fff21efa0cf1c15dbe55ec7cc0abd4a4ba072f2b840b6483",
+          "size": 567808
+        },
+        {
+          "name": "CHECKSUMS.sha256",
+          "sha256": "28c9d72af899a46526a4e0d208dedb4c6db751116cf4bab25709c028ad341416",
+          "size": 92
+        }
+      ],
+      "review": {
+        "evidence_sha256": "936bbd0bb4e9a2e964847ed75f10c57b8cae44b154c00510115117e26692ba70",
+        "status": "passed"
+      },
+      "source_commit": "bef954710e6883d24eb22042e62cbd5d24674dc9",
+      "source_tag": "v2.3.4",
+      "trial": {
+        "evidence_sha256": "761c2c78fd8b5cc36bcf4b2f5f2bef1977e3bd114d48d6c2b4ce693b308bdbb8",
+        "status": "passed"
+      },
+      "version": "2.3.4"
+    }
+  ]
+}
