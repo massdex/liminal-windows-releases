@@ -1,0 +1,22 @@
+name: Public release records
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  records:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify release history and public assets
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ "${BASE_SHA:-}" = "0000000000000000000000000000000000000000" ]; then BASE_SHA=; fi
+          python3 .github/checks/releases.py "${BASE_SHA:-}"

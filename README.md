@@ -3,8 +3,8 @@
 This public repository is the binary-only update feed for Liminal Suite on Windows.
 
 - The application source is maintained separately in a private repository.
-- Installers are attached to GitHub Releases; they are not committed to this repository.
-- Each release includes SHA-256 checksums and release notes.
-- Liminal never installs an update silently. The app opens this release page so the user remains in control of download and installation.
+- Immutable per-version records and RELEASES.json identify each release. GitHub Releases serve the installer and checksum assets.
+- Each release includes the versioned installer, its matching SHA-256 checksum, and release notes.
+- Liminal can check this feed in-app, then offers separate **Download** and **Download & install** choices. It never downloads without an explicit choice or installs silently; Windows Setup remains the final user-controlled step.
 
 Use the [Releases](https://github.com/massdex/liminal-windows-releases/releases) page to download the latest Windows installer.

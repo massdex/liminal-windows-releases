@@ -1,0 +1,26 @@
+{
+  "date": "2026-08-15",
+  "files": [
+    {
+      "name": "Liminal-Setup-v2.3.3.exe",
+      "sha256": "647f58d4aa62bc48eabe9d5e129a6a04c77bd8432c96a09764f86d8c56e22510",
+      "size": 492032
+    },
+    {
+      "name": "CHECKSUMS.sha256",
+      "sha256": "6542a2bd7c9500bdfa8a0569e5ebc15d91aa7db96829113f579d22857d8b2429",
+      "size": 92
+    }
+  ],
+  "review": {
+    "evidence_sha256": null,
+    "status": "historical"
+  },
+  "source_commit": "498bd528848c5016aa061c0b21e96e8731244fb9",
+  "source_tag": "v2.3.3",
+  "trial": {
+    "evidence_sha256": null,
+    "status": "historical"
+  },
+  "version": "2.3.3"
+}
